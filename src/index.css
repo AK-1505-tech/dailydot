@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm amber paper: pale honey page, deep brown ink, amber accent. */
+    --background: 48 100% 96%;
+    --foreground: 22 78% 26%;
+    --card: 48 100% 98%;
+    --card-foreground: 22 78% 26%;
+    --popover: 48 100% 98%;
+    --popover-foreground: 22 78% 26%;
+    --primary: 32 95% 44%;
+    --primary-foreground: 48 100% 97%;
+    --secondary: 48 96% 89%;
+    --secondary-foreground: 22 78% 26%;
+    --muted: 48 90% 91%;
+    --muted-foreground: 32 38% 40%;
+    --accent: 46 97% 65%;
+    --accent-foreground: 22 78% 26%;
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 48 100% 97%;
+    --border: 45 62% 85%;
+    --input: 45 62% 85%;
+    --ring: 32 95% 44%;
+    --chart-1: 32 95% 44%;
+    --chart-2: 46 97% 65%;
+    --chart-3: 22 78% 26%;
+    --chart-4: 48 96% 89%;
+    --chart-5: 48 100% 96%;
+    --radius: 0.5rem;
+    /* Lora carries the page (dates, entries); Mulish handles the small labels. */
+    --font-heading: "Lora", Georgia, "Times New Roman", serif;
+    --font-body: "Mulish", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "Lora", Georgia, "Times New Roman", serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --sidebar-background: 48 100% 98%;
+    --sidebar-foreground: 22 78% 26%;
+    --sidebar-primary: 32 95% 44%;
+    --sidebar-primary-foreground: 48 100% 97%;
+    --sidebar-accent: 48 96% 89%;
+    --sidebar-accent-foreground: 22 78% 26%;
+    --sidebar-border: 45 62% 85%;
+    --sidebar-ring: 32 95% 44%;
+  }
+
+  .dark {
+    /* The same palette by lamplight: dark brown page, honey ink, brighter amber. */
+    --background: 24 30% 9%;
+    --foreground: 48 100% 94%;
+    --card: 24 28% 12%;
+    --card-foreground: 48 100% 94%;
+    --popover: 24 28% 12%;
+    --popover-foreground: 48 100% 94%;
+    --primary: 32 95% 52%;
+    --primary-foreground: 24 40% 10%;
+    --secondary: 24 22% 18%;
+    --secondary-foreground: 48 100% 94%;
+    --muted: 24 22% 18%;
+    --muted-foreground: 42 25% 68%;
+    --accent: 46 70% 45%;
+    --accent-foreground: 24 40% 10%;
+    --destructive: 0 62% 42%;
+    --destructive-foreground: 48 100% 96%;
+    --border: 26 20% 22%;
+    --input: 26 20% 22%;
+    --ring: 32 95% 52%;
+    --chart-1: 32 95% 52%;
+    --chart-2: 46 70% 60%;
+    --chart-3: 48 100% 94%;
+    --chart-4: 24 22% 18%;
+    --chart-5: 24 28% 12%;
+    --sidebar-background: 24 28% 12%;
+    --sidebar-foreground: 48 100% 94%;
+    --sidebar-primary: 32 95% 52%;
+    --sidebar-primary-foreground: 24 40% 10%;
+    --sidebar-accent: 24 22% 18%;
+    --sidebar-accent-foreground: 48 100% 94%;
+    --sidebar-border: 26 20% 22%;
+    --sidebar-ring: 32 95% 52%;
+  }
+}
+
+
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
